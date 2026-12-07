@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InventoryBackoffice.Api/InventoryBackoffice.Api.csproj" />
+  <Project Path="InventoryBackoffice.Application/InventoryBackoffice.Application.csproj" />
+  <Project Path="InventoryBackoffice.Infrastructure/InventoryBackoffice.Infrastructure.csproj" />
+  <Project Path="InventoryBackoffice.Models/InventoryBackoffice.Models.csproj" />
+</Solution>
